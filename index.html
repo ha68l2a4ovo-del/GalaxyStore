@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galaxy Store</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<nav>
+
+<div class="logo">
+🌌 Galaxy Store
+</div>
+
+<ul>
+
+<li><a href="#home">الرئيسية</a></li>
+
+<li><a href="#about">من نحن</a></li>
+
+<li><a href="#products">المنتجات</a></li>
+
+<li><a href="#contact">تواصل معنا</a></li>
+
+</ul>
+
+<div class="cart-box">
+
+🛒 <span id="cart">0</span>
+
+</div>
+
+</nav>
+
+<section id="home" class="hero">
+
+<h1>استكشف أسرار الكون</h1>
+
+<p>
+
+متجر متخصص في المنتجات الفلكية
+لعشاق النجوم والكواكب والفضاء
+
+</p>
+
+<button onclick="goProducts()">
+
+ابدأ رحلتك الفضائية 🚀
+
+</button>
+
+</section>
+
+<section id="about">
+
+<h2>من نحن</h2>
+
+<p>
+
+Galaxy Store متجر يهدف إلى نشر الثقافة
+الفلكية وتوفير منتجات تعليمية لمحبي
+الفضاء واستكشاف الكون.
+
+</p>
+
+</section>
+
+<section id="products">
+
+<h2>منتجاتنا</h2>
+
+<input
+type="text"
+id="search"
+placeholder="ابحث عن منتج..."
+onkeyup="searchProduct()"
+>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=600">
+
+<h3>مجسم كوكب الأرض</h3>
+
+<p>مجسم تعليمي عالي الجودة.</p>
+
+<span>120 ريال</span>
+
+<button onclick="addCart()">
+
+أضف للسلة
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?w=600">
+
+<h3>تلسكوب احترافي</h3>
+
+<p>مثالي لرصد النجوم والكواكب.</p>
+
+<span>950 ريال</span>
+
+<button onclick="addCart()">
+
+أضف للسلة
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?w=600">
+
+<h3>خريطة النجوم</h3>
+
+<p>خريطة للكوكبات السماوية.</p>
+
+<span>60 ريال</span>
+
+<button onclick="addCart()">
+
+أضف للسلة
+
+</button>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600">
+
+<h3>مجسم كوكب زحل</h3>
+
+<p>مجسم رائع لمحبي الفضاء.</p>
+
+<span>150 ريال</span>
+
+<button onclick="addCart()">
+
+أضف للسلة
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>تواصل معنا</h2>
+
+<form>
+
+<input type="text" placeholder="الاسم">
+
+<input type="email" placeholder="البريد الإلكتروني">
+
+<textarea placeholder="اكتب رسالتك"></textarea>
+
+<button type="submit">
+
+إرسال
+
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 Galaxy Store
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
